@@ -5,10 +5,20 @@ document.addEventListener('DOMContentLoaded', function() {
         return;
     }
 
+    // NetSciX 2027 and NetSci 2027 logos at the top right of the page
+    // content, in date order. style.css reserves the space for them, so
+    // they never move the content.
     const logoRow = document.createElement('div');
     logoRow.className = 'logo-row';
-    logoRow.innerHTML = '<img src="images/netsci4.png" alt="NetSci 2026" class="logo-row-image">';
-    main.parentNode.insertBefore(logoRow, main);
+    logoRow.innerHTML =
+        '<a href="https://netscix2027.github.io/" target="_blank" rel="noopener" class="logo-row-link">' +
+            '<img src="images/netscix2027-logo.png" alt="NetSciX 2027 Hong Kong" class="logo-row-image netscix">' +
+        '</a>' +
+        '<a href="https://netsci2027.github.io/" target="_blank" rel="noopener" class="logo-row-link">' +
+            '<img src="images/netsci2027-logo.svg" alt="NetSci 2027" class="logo-row-image">' +
+            '<span class="logo-row-caption">Dresden 2027</span>' +
+        '</a>';
+    main.insertBefore(logoRow, main.firstChild);
 
     const sponsorsSlot = document.querySelector('[data-sponsors]');
     if (!sponsorsSlot) {
@@ -42,10 +52,10 @@ document.addEventListener('DOMContentLoaded', function() {
             </div>
             <div class="logos centered">
                 <div class="logo-placeholder">
-                    <img src="images/thups2.png" alt="Tsinghua University Press" style="width: 400px; height: 80px; background: #eee; display: block;">
+                    <img src="images/thups2.png" alt="Department of Psychological and Cognitive Sciences, Tsinghua University" style="width: 400px; height: 80px; background: #eee; display: block;">
                 </div>
                 <div class="logo-placeholder">
-                    <img src="images/thucs.png" alt="Tsinghua University" style="width: 350px; height: 120px; background: #eee; display: block;">
+                    <img src="images/thucs.png" alt="Department of Computer Science and Technology, Tsinghua University" style="width: 350px; height: 120px; background: #eee; display: block;">
                 </div>
             </div>
         </div>

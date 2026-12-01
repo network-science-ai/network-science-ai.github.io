@@ -47,7 +47,7 @@ nav ul {
 nav a {
     color: white;
     text-decoration: none;
-    transition: color 0.3s;
+    transition: background-color 0.3s;
     padding: 0.5rem 0.75rem;
     border-radius: 4px;
     white-space: normal; /* allow wrapping to multiple lines */
@@ -55,9 +55,11 @@ nav a {
     display: inline-block;
 }
 
-nav a:hover {
-    color: #000000;
-    background: rgba(255, 255, 255, 0.1);
+/* Keep the text white on the dark banner; the lighter background marks the item */
+nav a:hover,
+nav a:focus-visible {
+    color: white;
+    background: rgba(255, 255, 255, 0.3);
 }
 
 nav a.active {
@@ -75,16 +77,75 @@ html {
     scroll-padding-top: 100px;
 }
 
-.logo-row {
-    display: flex;
-    justify-content: flex-end;
-    padding: 0rem 20px;
-    background: white;
+/* Space above the page content, the same on every page. The NetSci logo
+   (js/logo-injector.js, static on 2026.html) sits in it at the right edge
+   of the content column. The logo is out of the flow and sized to fit the
+   band, so it never changes where the content starts. */
+main.container {
+    --logo-band: 5.5rem;
+    position: relative;
+    padding-top: var(--logo-band);
 }
 
+.logo-row {
+    position: absolute;
+    top: 0;
+    right: 20px; /* the container's side padding */
+    height: var(--logo-band);
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+/* Sized by height so it always fits the band */
 .logo-row-image {
-    width: 200px;
-    height: auto;
+    display: block;
+    height: 3rem;
+    width: auto;
+}
+
+/* The NetSci 2026 image already includes "Boston 2026" and has wide white
+   margins (2026.html) */
+.logo-row-image.with-edition {
+    height: 5rem;
+}
+
+/* The NetSciX 2027 image already includes "Hong Kong | 2027" */
+.logo-row-image.netscix {
+    height: 4rem;
+}
+
+/* Small phones: shrink both logos so the pair fits the content width */
+@media (max-width: 400px) {
+    .logo-row {
+        gap: 1rem;
+    }
+
+    .logo-row-image {
+        height: 2.5rem;
+    }
+
+    .logo-row-image.netscix {
+        height: 3.25rem;
+    }
+
+    .logo-row-caption {
+        font-size: 0.9rem;
+    }
+}
+
+/* NetSci 2027 logo (plain SVG mark) with the edition written underneath */
+.logo-row-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo-row-caption {
+    color: #d1232a;
+    font-size: 1.05rem;
+    line-height: 1.2;
 }
 
 .main-logo-right {
@@ -125,6 +186,19 @@ footer {
     padding: 2rem 0;
     margin-top: 3rem;
 }
+
+/* LinkedIn and X icons in the footer */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.social-links a {
+    display: flex; /* no stray inline whitespace around the icons */
+}
+
 /* Organizer Cards */
 .organizer-card {
     background: #f8f9fa;
@@ -950,4 +1024,30 @@ header nav {
 
 .gallery img:hover {
     transform: scale(1.05);
+}
+/* 2026 archive page: in-page links to each archived section.
+   Selectors carry the class so they win over the white header-nav rules above. */
+.archive-nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+}
+
+.archive-nav a {
+    color: #2c3e50;
+    background: #f8f9fa;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 0.35rem 0.8rem;
+    font-size: 0.98rem;
+    font-weight: 600;
+}
+
+.archive-nav a:hover {
+    color: #fff;
+    background: #2c3e50;
+    border-color: #2c3e50;
 }

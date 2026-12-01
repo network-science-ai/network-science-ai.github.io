@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NetSci Satellite 2026 - Photos</title>
+    <title>NSIA 2026 Archive - Network Science Informs AI (NSIA)</title>
     <script>document.write('<link rel="stylesheet" href="style.css?v=' + new Date().getTime() + '">');</script>
 </head>
 <body>
@@ -23,10 +23,8 @@
                 <li><a href="index.html">Home</a></li>
                 <li><a href="speakers.html">Speakers</a></li>
                 <li><a href="schedule.html">Schedule</a></li>
-                <li><a href="poster.html">Slides/Posters</a></li>
                 <li><a href="organizers.html">Committees</a></li>
                 <li><a href="abstracts.html">Call for Abstracts</a></li>
-                <li><a href="special-issue.html">Special Issue</a></li>
                 <li><a href="job-offers.html">Job Offers</a></li>
                 <li><a href="communication.html">Media</a></li>
                 <li><a href="2026.html" class="active">2026</a></li>
@@ -35,33 +33,759 @@
         </nav>
     </div>
 </header>
+
 <main class="container">
-    <section>
-        <h2>Event Photos 2026</h2>
+    <!-- The archive keeps the NetSci 2026 logo; the other pages get theirs from js/logo-injector.js. -->
+    <div class="logo-row">
+        <img src="images/netsci4.png" alt="NetSci Boston 2026" class="logo-row-image with-edition">
+    </div>
+    <section id="top">
+        <h2>NSIA 2026 Archive</h2>
+        <p>This page archives the <strong>inaugural edition</strong> of the <em>Network Science Informs AI (NSIA)</em> satellite, held on June 1st, 2026 in Boston, USA as part of <strong>NetSci 2026</strong>.</p>
+        <nav class="archive-nav" aria-label="NSIA 2026 archive sections">
+            <ul>
+                <li><a href="#event-details">Event Details</a></li>
+                <li><a href="#speakers">Speakers</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#slides-posters">Slides/Posters</a></li>
+                <li><a href="#committees">Committees</a></li>
+                <li><a href="#call-for-abstracts">Call for Abstracts</a></li>
+                <li><a href="#special-issue">Special Issue</a></li>
+                <li><a href="#media">Media</a></li>
+                <li><a href="#photos">Photos</a></li>
+                <li><a href="#sponsors">Sponsors</a></li>
+            </ul>
+        </nav>
+    </section>
+
+    <section id="event-details">
+        <h2>Event Details</h2>
+        <p>The event was a great success, featuring a mix of <strong>invited speakers and contributed talks</strong>. More photos from the event are available <a href="https://drive.google.com/drive/folders/1mFm503yROeW207354VHaxJj00UbiiUtl?usp=sharing">here</a>. You can also leave some feedback for the satellite at this <a href="https://docs.google.com/forms/d/e/1FAIpQLScZjlW5ajANqSKWcatRKjboH9i75-D7VsixCMBGb93uZE5iOw/viewform?usp=dialog">form</a>.</p>
+        <br>
+        <p><strong>Date:</strong> Monday, June 1st, 2026</p>
+        <p><strong>Time:</strong> 14:00 – 18:30</p>
+        <p><strong>Satellite Location:</strong> Porter Square B, Hyatt Regency Boston/Cambridge</p>
+        <p><strong>Poster Session:</strong> Amesbury Ballroom, Hyatt Regency Boston/Cambridge</p>
+        <p><strong>Dinner:</strong> Held after the satellite at <a href="https://www.ameliastrattoria.com/">Amelia's Trattoria</a>.</p>
+        <p><strong>Organizers:</strong> The NSIA 2026 satellite was organized by members of the <a href="https://brain.tsinghua.edu.cn/en/Research1/Research_Centers/Complex_Network_Intelligence_Center.htm">Center for Complex Network Intelligence</a> (CCNI) from Tsinghua University and was sponsored by <a href="https://www.sparsemindai.com/?lang=en">SparseMind AI</a>.</p>
+        <p style="text-align: center; font-size: 24px; margin-top: 1.5rem;"><strong>#NSIA2026</strong></p>
+    </section>
+
+    <section id="speakers">
+        <h2>Invited Speakers (alphabetical order)</h2>
+        <!-- Filled by js/speakers.js from js/speakers-data-2026.js -->
+        <div class="speakers-grid" id="speakers-grid"></div>
+
+        <svg aria-hidden="true" style="position: absolute; width: 0; height: 0; overflow: hidden;">
+            <symbol id="icon-x" viewBox="0 0 24 24">
+                <path d="M18.3 2H21l-6.5 7.4L22 22h-6.6l-4.3-6.6L5.2 22H2.5l7-8L2 2h6.7l3.9 6L18.3 2z"></path>
+            </symbol>
+            <symbol id="icon-linkedin" viewBox="0 0 24 24">
+                <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM0 8h5v16H0V8zm7.5 0H12v2.2h.1c.6-1.1 2.1-2.2 4.3-2.2 4.6 0 5.4 3 5.4 6.9V24h-5v-6.3c0-1.5 0-3.4-2.1-3.4-2.1 0-2.4 1.6-2.4 3.3V24h-5V8z"></path>
+            </symbol>
+            <symbol id="icon-website" viewBox="0 0 24 24">
+                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm6.7 6H15c-.3-1.1-.8-2.2-1.5-3.1 2 .6 3.7 1.9 5.2 3.1zM12 4c1 1.2 1.8 2.6 2.2 4H9.8C10.2 6.6 11 5.2 12 4zM4.1 14c-.1-.6-.1-1.3 0-2h4.1c-.1.7-.1 1.3 0 2H4.1zm.2 2h3.9c.3 1.1.8 2.2 1.5 3.1-2-.6-3.7-1.9-5.4-3.1zM8.2 8H4.3c1.6-2 3.5-3.5 5.4-3.1-.7.9-1.2 2-1.5 3.1zM12 20c-1-1.2-1.8-2.6-2.2-4h4.4c-.4 1.4-1.2 2.8-2.2 4zm2.8-6H9.2c-.1-.7-.1-1.3 0-2h5.6c.1.7.1 1.3 0 2zm1-6c-.3-1.1-.8-2.2-1.5-3.1 2 .6 3.7 1.9 5.4 3.1h-3.9zm-.1 8h3.9c-1.6 2-3.5 3.5-5.4 3.1.7-.9 1.2-2 1.5-3.1z"></path>
+            </symbol>
+            <symbol id="icon-scholar" viewBox="0 0 24 24">
+                <path d="M12 3L1 9l11 6 9-4.9V17h2V9L12 3zm-7.4 6L12 13l7.4-4L12 5 4.6 9z"></path>
+                <path d="M6 13.5V18c0 1.1 2.7 2 6 2s6-.9 6-2v-4.5l-6 3.2-6-3.2z"></path>
+            </symbol>
+        </svg>
+    </section>
+
+    <section id="schedule">
+        <h2>Schedule</h2>
+        <p><strong>Date:</strong> Monday 1 June 2026, 14:00-18:30</p>
+        <section>
+            <h3>Session I (14:00 - 16:15)</h3>
+            <table class="schedule-table">
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Title</th>
+                        <th>Speaker</th>
+                        <th>Type</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="time">14:00 - 14:15</td>
+                        <td class="talk-title">Opening Remarks</td>
+                        <td class="speaker">
+                            <div class="speaker-placeholder">Carlo V. Cannistraci</div>
+                            <div class="affiliation">Tsinghua University</div>
+                        </td>
+                        <td class="talk-type">Opening</td>
+                    </tr>
+                    <tr>
+                        <td class="time">14:15 - 14:45</td>
+                        <td class="talk-title"><a href="#slot-invited-1415">Simplicity Within Biological Complexity</a></td>
+                        <td class="speaker">
+                            <div class="speaker-placeholder"><a href="#speaker-4">Nataša Pržulj</a></div>
+
+                            <div class="affiliation">Mohamed Bin Zayed University of Artificial Intelligence (MBZUAI)</div>
+                        </td>
+                        <td class="talk-type">Invited Talk</td>
+                    </tr>
+                    <tr>
+                        <td class="time">14:45 - 15:00</td>
+                        <td class="talk-title"><a href="#talk-contrib-from-graphons-to-graphlets">From Graphons to Graphlets: A Graph-Limit Lens on Sparse Neural Connectivity and Training</a></td>
+                        <td class="speaker">
+                            <div class="speaker-placeholder">Siddhi Kanta Mishra</div>
+                            <div class="affiliation">University of Central Florida</div>
+                        </td>
+                        <td class="talk-type">Contributed Talk</td>
+                    </tr>
+                    <tr>
+                        <td class="time">15:00 - 15:30</td>
+                        <td class="talk-title"><a href="#slot-invited-1500">Smarter and Sparser AI with Complex Network Science</a></td>
+                        <td class="speaker">
+                            <div class="speaker-placeholder"><a href="#speaker-2">Rebekka Burkholz</a></div>
+                            <div class="affiliation">Helmholtz Center CISPA</div>
+                        </td>
+                        <td class="talk-type">Invited Talk</td>
+                    </tr>
+                    <tr>
+                        <td class="time">15:30 - 15:45</td>
+                        <td class="talk-title"><a href="#talk-contrib-emergence-of-giant-component">Emergence of giant component in percolated artificial neural networks</a></td>
+                        <td class="speaker">
+                            <div class="speaker-placeholder">Adrien Pontlevy</div>
+                            <div class="affiliation">Paris Brain Institute</div>
+                        </td>
+                        <td class="talk-type">Contributed Talk</td>
+                    </tr>
+                    <tr>
+                        <td class="time">15:45 - 16:15</td>
+                        <td class="talk-title"><a href="#slot-invited-1545">The Cost of Sharing: From Topological Multitasking Limits to Semantic Horizons</a></td>
+                        <td class="speaker">
+                            <div class="speaker-placeholder"><a href="#speaker-3">Giovanni Petri</a></div>
+                            <div class="affiliation">Northeastern University London</div>
+                        </td>
+                        <td class="talk-type">Invited Talk</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="break-section">
+            <h3>Coffee Break (16:15 - 16:45)</h3>
+            <p><strong>Poster Session:</strong> Amesbury Ballroom | Hyatt Regency Boston/Cambridge</p>
+        </section>
+
+        <section>
+            <h3>Session II (16:45 - 18:30)</h3>
+            <table class="schedule-table">
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Title</th>
+                        <th>Speaker</th>
+                        <th>Type</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="time">16:45 - 17:00</td>
+                        <td class="talk-title"><a href="#talk-contrib-robustness-in-sparse-artificial-neural-networks">Robustness in sparse artificial neural networks trained with adaptive topology</a></td>
+                        <td class="speaker">
+                            <div class="speaker-placeholder">Bendeguz Sulyok</div>
+                            <div class="affiliation">Semmelweis University</div>
+                        </td>
+                        <td class="talk-type">Contributed Talk</td>
+                    </tr>
+                    <tr>
+                        <td class="time">17:00 - 17:30</td>
+                        <td class="talk-title"><a href="#slot-invited-1700">Representation Learning and Physics</a></td>
+                        <td class="speaker">
+                            <div class="speaker-placeholder"><a href="#speaker-5">Michael Williams</a></div>
+                            <div class="affiliation">MIT</div>
+                        </td>
+                        <td class="talk-type">Invited Talk</td>
+                    </tr>
+                    <tr>
+                        <td class="time">17:30 - 17:45</td>
+                        <td class="talk-title"><a href="#talk-contrib-task-complexity-shapes-internal-representations">Task complexity shapes internal representations and robustness in neural networks</a></td>
+                        <td class="speaker">
+                            <div class="speaker-placeholder">Robert Jankowski</div>
+                            <div class="affiliation">Delft University of Technology</div>
+                        </td>
+                        <td class="talk-type">Contributed Talk</td>
+                    </tr>
+                    <tr>
+                        <td class="time">17:45 - 18:15</td>
+                        <td class="talk-title"><a href="#slot-invited-1745">Compositional Sparsity</a></td>
+                        <td class="speaker">
+                            <div class="speaker-placeholder"><a href="#speaker-1">Tomaso Poggio</a></div>
+                            <div class="affiliation">MIT</div>
+                        </td>
+                        <td class="talk-type">Invited Talk</td>
+                    </tr>
+                    <tr>
+                        <td class="time">18:15 - 18:30</td>
+                        <td class="talk-title">Closing Remarks, Voting, and Prizes</td>
+                        <td class="speaker">
+                            <div class="speaker-placeholder">Carlo V. Cannistraci</div>
+                            <div class="affiliation">Tsinghua University</div>
+                        </td>
+                        <td class="talk-type">Closing</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </section>
+
+    <section id="slides-posters">
+        <h2>Slides/Posters</h2>
+        <section>
+            <h3>Talks</h3>
+            <h4>Invited Talks</h4>
+            <div class="card-grid invited-grid">
+                <div class="card" id="slot-invited-1415">
+                    <div class="card-photo"><img src="images/natasa.jpeg" alt="Nataša Pržulj"></div>
+                    <div class="card-content">
+                        <div class="card-title">Simplicity Within Biological Complexity</div>
+                        <div class="card-meta">Nataša Pržulj — Mohamed Bin Zayed University of AI</div>
+                        <div class="card-abstract">Slides: TBC</div>
+                    </div>
+                </div>
+
+                <div class="card" id="slot-invited-1500">
+                    <div class="card-photo"><img src="images/burkholz.jpeg" alt="Rebekka Burkholz"></div>
+                    <div class="card-content">
+                        <div class="card-title">Smarter and Sparser AI with Complex Network Science</div>
+                        <div class="card-meta">Rebekka Burkholz — Helmholtz Center CISPA</div>
+                        <div class="card-abstract"><a href="documents/burkholz_slides.pdf" target="_blank" rel="noopener">Slides</a></div>
+                    </div>
+                </div>
+
+                <div class="card" id="slot-invited-1545">
+                    <div class="card-photo"><img src="images/petri.png" alt="Giovanni Petri"></div>
+                    <div class="card-content">
+                        <div class="card-title">The Cost of Sharing: From Topological Multitasking Limits to Semantic Horizons</div>
+                        <div class="card-meta">Giovanni Petri — Northeastern University London</div>
+                        <div class="card-abstract"><a href="documents/petri_slides.pdf" target="_blank" rel="noopener">Slides</a></div>
+                    </div>
+                </div>
+
+                <div class="card" id="slot-invited-1700">
+                    <div class="card-photo"><img src="images/williams.jpg" alt="Michael Williams"></div>
+                    <div class="card-content">
+                        <div class="card-title">Representation Learning and Physics</div>
+                        <div class="card-meta">Michael Williams — MIT</div>
+                        <div class="card-abstract"><a href="documents/williams_slides.pdf" target="_blank" rel="noopener">Slides</a></div>
+                    </div>
+                </div>
+
+                <div class="card" id="slot-invited-1745">
+                    <div class="card-photo"><img src="images/poggio.png" alt="Tomaso Poggio"></div>
+                    <div class="card-content">
+                        <div class="card-title">Compositional Sparsity</div>
+                        <div class="card-meta">Tomaso Poggio — MIT</div>
+                        <div class="card-abstract"><a href="documents/poggio_slides.pdf" target="_blank" rel="noopener">Slides</a></div>
+                    </div>
+                </div>
+            </div>
+
+            <h4>Contributed Talks</h4>
+            <div class="card-grid contributed-grid">
+                <div class="card" id="talk-contrib-from-graphons-to-graphlets">
+                    <div class="card-photo"><img src="images/siddhi.jpeg" alt="Siddhi Kanta Mishra"></div>
+                    <div class="card-content">
+                        <div class="card-title">From Graphons to Graphlets: A Graph-Limit Lens on Sparse Neural Connectivity and Training</div>
+                        <div class="card-meta">Siddhi Kanta Mishra — University of Central Florida</div>
+                        <div class="card-abstract"><a href="documents/siddhi_slides.pdf" target="_blank" rel="noopener">Slides</a></div>
+                    </div>
+                </div>
+
+                <div class="card" id="talk-contrib-emergence-of-giant-component">
+                    <div class="card-photo"><img src="images/adrien.jpeg" alt="Adrien Pontlevy"></div>
+                    <div class="card-content">
+                        <div class="card-title">Emergence of giant component in percolated artificial neural networks</div>
+                        <div class="card-meta">Adrien Pontlevy — Paris Brain Institute</div>
+                        <div class="card-abstract"><a href="documents/pontlevy_slides.pdf" target="_blank" rel="noopener">Slides</a></div>
+                    </div>
+                </div>
+
+                <div class="card" id="talk-contrib-robustness-in-sparse-artificial-neural-networks">
+                    <div class="card-photo"><img src="images/sulyok.jpg" alt="Bendeguz Sulyok"></div>
+                    <div class="card-content">
+                        <div class="card-title">Robustness in sparse artificial neural networks trained with adaptive topology</div>
+                        <div class="card-meta">Bendeguz Sulyok — Semmelweis University</div>
+                        <div class="card-abstract"><a href="documents/sulyok_slides.pdf" target="_blank" rel="noopener">Slides</a></div>
+
+                    </div>
+                </div>
+
+                <div class="card" id="talk-contrib-task-complexity-shapes-internal-representations">
+                    <div class="card-photo"><img src="images/jankowski.jpg" alt="Robert Jankowski"></div>
+                    <div class="card-content">
+                        <div class="card-title">Task complexity shapes internal representations and robustness in neural networks</div>
+                        <div class="card-meta">Robert Jankowski — Delft University of Technology</div>
+                        <div class="card-award">🏆 Best Contributed Talk Award</div>
+                        <div class="card-abstract"><a href="documents/jankowski_slides.pdf" target="_blank" rel="noopener">Slides</a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h3>Posters</h3>
+            <div class="poster-grid">
+                <div class="card poster-card">
+                    <div class="poster-preview">
+                        <iframe loading="lazy" src="documents/chts_poster.pdf" title="Poster preview"></iframe>
+                    </div>
+                    <div class="card-content">
+                        <div class="poster-name">A Brain network science modelling of sparse neural networks enables Transformers and LLMs to perform as fully connected</div>
+                        <div class="poster-author">Yingtao Zhang, Diego Cerretti, Jialin Zhao, Wenjing Wu, Ziheng Liao, Umberto Michieli, Carlo Vittorio Cannistraci</div>
+                        <div class="poster-abstract">
+                            <a href="documents/chts_poster.pdf" target="_blank" rel="noopener">Poster</a> |
+                            <a href="https://openreview.net/forum?id=OM0Qkq9xtY" target="_blank" rel="noopener">Published (NeurIPS 2025)</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card poster-card">
+                    <div class="poster-preview">
+                        <iframe loading="lazy" src="documents/cha_poster.pdf" title="Poster preview"></iframe>
+                    </div>
+                    <div class="card-content">
+                        <div class="poster-name">Adaptive Cannistraci Hebb Network Automata Modelling of Complex Networks for Path based Link Prediction</div>
+                        <div class="poster-author">Jialin Zhao, Alessandro Muscoloni, Umberto Michieli, Yingtao Zhang, Carlo Vittorio Cannistraci</div>
+                        <div class="poster-abstract">
+                            <a href="documents/cha_poster.pdf" target="_blank" rel="noopener">Poster</a> |
+                            <a href="https://openreview.net/forum?id=fxxMReBRhi" target="_blank" rel="noopener">Published (NeurIPS 2025)</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card poster-card">
+                    <div class="poster-preview">
+                        <iframe loading="lazy" src="documents/pontlevy_poster.pdf" title="Poster preview"></iframe>
+                    </div>
+                    <div class="card-content">
+                        <div class="poster-name">Emergence of giant component in percolated artificial neural networks</div>
+                        <div class="poster-author">Adrien Pontlevy, Fabrizio de Vico Fallani</div>
+                        <div class="poster-abstract">
+                            <a href="documents/pontlevy_poster.pdf" target="_blank" rel="noopener">Poster</a> |
+                            <a href="documents/pontlevy_abstract.pdf" target="_blank" rel="noopener">Abstract</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card poster-card">
+                    <div class="poster-preview">
+                        <iframe loading="lazy" src="documents/kranthi_poster.pdf" title="Poster preview"></iframe>
+                    </div>
+                    <div class="card-content">
+                        <div class="poster-name">Entropy and Heterogeneity in the AI Research-to-Product Knowledge Transfer Network</div>
+                        <div class="poster-author">Kranthi Kumar Manchikanti</div>
+                        <div class="poster-abstract">
+                            <a href="documents/kranthi_poster.pdf" target="_blank" rel="noopener">Poster</a> |
+                            <a href="documents/kranthi_abstract.pdf" target="_blank" rel="noopener">Abstract</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card poster-card">
+                    <div class="poster-preview">
+                        <iframe loading="lazy" src="documents/duc_poster.pdf" title="Poster preview"></iframe>
+                    </div>
+                    <div class="card-content">
+                        <div class="poster-name">Fréchet Regression on the Bures-Wasserstein Manifold</div>
+                        <div class="poster-author">Duc Toan Nguyen, Cesar A Uribe</div>
+                        <div class="poster-abstract">
+                            <a href="documents/duc_poster.pdf" target="_blank" rel="noopener">Poster</a> |
+                            <a href="documents/duc_abstract.pdf" target="_blank" rel="noopener">Abstract (in review)</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card poster-card">
+                    <div class="poster-preview">
+                        <iframe loading="lazy" src="documents/mishra_poster.pdf" title="Poster preview"></iframe>
+                    </div>
+                    <div class="card-content">
+                        <div class="poster-name">From Graphons to Graphlets: A Graph-Limit Lens on Sparse Neural Connectivity and Training</div>
+                        <div class="poster-author">Siddhi Kanta Mishra, Ivan Garibay</div>
+                        <div class="poster-abstract">
+                            <a href="documents/mishra_poster.pdf" target="_blank" rel="noopener">Poster</a> |
+                            <a href="documents/mishra_abstract.pdf" target="_blank" rel="noopener">Abstract</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card poster-card">
+                    <div class="poster-preview">
+                        <iframe loading="lazy" src="documents/zhang_poster.pdf" title="Poster preview"></iframe>
+                    </div>
+                    <div class="card-content">
+                        <div class="poster-name">Heavy-tailed update distributions arise from information-driven self-organization in nonequilibrium learning</div>
+                        <div class="poster-author">Xin-Ya Zhang, Chao Tang</div>
+                        <div class="poster-abstract">
+                            <a href="documents/zhang_poster.pdf" target="_blank" rel="noopener">Poster</a> |
+                            <a href="documents/zhang_abstract.pdf" target="_blank" rel="noopener">Abstract</a> |
+                            <a href="https://www.pnas.org/doi/10.1073/pnas.2523012122" target="_blank" rel="noopener">Published (PNAS, 2025)</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card poster-card">
+                    <div class="poster-preview">
+                        <iframe loading="lazy" src="documents/adler_poster.pdf" title="Poster preview: Latent Geometry-Driven Network Automata for Complex Network Dismantling"></iframe>
+                    </div>
+                    <div class="card-content">
+                        <div class="poster-name">Latent Geometry-Driven Network Automata for Complex Network Dismantling</div>
+                        <div class="poster-author">Thomas Adler, Marco Grassia, Ziheng Liao, Giuseppe Mangioni, Carlo Vittorio Cannistraci</div>
+                        <div class="poster-abstract">
+                            <a href="documents/adler_poster.pdf" target="_blank" rel="noopener">Poster</a> |
+                            <a href="https://openreview.net/forum?id=yz29QCGVzC&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2026%2FConference%2FAuthors%23your-submissions)" target="_blank" rel="noopener">Published (ICLR 2026)</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card poster-card">
+                    <div class="poster-preview">
+                        <iframe loading="lazy" src="documents/joshi_poster2.pdf" title="Poster preview"></iframe>
+                    </div>
+                    <div class="card-content">
+                        <div class="poster-name">Preserving Manifold Structure in Landmark Coresets: Morse-Seeded Sampling on kNN Graphs</div>
+                        <div class="poster-author">Tirth Joshi</div>
+                        <div class="card-award">🏆 Best Poster Award</div>
+                        <div class="poster-abstract">
+                            <a href="documents/joshi_poster2.pdf" target="_blank" rel="noopener">Poster</a> |
+                            <a href="documents/joshi_abstract.pdf" target="_blank" rel="noopener">Abstract</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card poster-card">
+                    <div class="poster-preview">
+                        <iframe loading="lazy" src="documents/sulyok_poster.pdf" title="Poster preview"></iframe>
+                    </div>
+                    <div class="card-content">
+                        <div class="poster-name">Robustness in sparse artificial neural networks trained with adaptive topology</div>
+                        <div class="poster-author">Bendeguz Sulyok</div>
+                        <div class="poster-abstract">
+                            <a href="documents/sulyok_poster.pdf" target="_blank" rel="noopener">Poster</a> |
+                            <a href="documents/sulyok_abstract.pdf" target="_blank" rel="noopener">Abstract (in review)</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card poster-card">
+                    <div class="poster-preview">
+                        <iframe loading="lazy" src="documents/ding_poster.pdf" title="Poster preview"></iframe>
+                    </div>
+                    <div class="card-content">
+                        <div class="poster-name">Simulation based inference for MRI diffusion microstructure models</div>
+                        <div class="poster-author">Ding Zhou, Yousef Yeganeh, Azade Farshad, Saad Jbabdi, Hossein Rafipoor, Nassir Navab</div>
+                        <div class="poster-abstract">
+                            <a href="documents/ding_poster.pdf" target="_blank" rel="noopener">Poster</a> |
+                            <a href="documents/ding_abstract.pdf" target="_blank" rel="noopener">Abstract</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card poster-card">
+                    <div class="poster-preview">
+                        <iframe loading="lazy" src="documents/franco_poster.pdf" title="Poster preview"></iframe>
+                    </div>
+                    <div class="card-content">
+                        <div class="poster-name">Spark: Modular Spiking Neural Networks</div>
+                        <div class="poster-author">Mario Franco, Carlos Gershenson</div>
+                        <div class="poster-abstract">
+                            <a href="documents/franco_poster.pdf" target="_blank" rel="noopener">Poster</a> |
+                            <a href="documents/franco_abstract.pdf" target="_blank" rel="noopener">Abstract</a> |
+                            <a href="https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1817837/full" target="_blank" rel="noopener">Published (Frontiers in AI, 2026)</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card poster-card">
+                    <div class="poster-preview">
+                        <iframe loading="lazy" src="documents/jankowski_poster.pdf" title="Poster preview"></iframe>
+                    </div>
+                    <div class="card-content">
+                        <div class="poster-name">Task complexity shapes internal representations and robustness in neural networks</div>
+                        <div class="poster-author">Robert Jankowski, Filippo Radicchi, M. Angeles Serrano, Marian Boguña, Santo Fortunato</div>
+                        <div class="poster-abstract">
+                            <a href="documents/jankowski_poster.pdf" target="_blank" rel="noopener">Poster</a> |
+                            <a href="documents/jankowski_abstract.pdf" target="_blank" rel="noopener">Abstract</a> |
+                            <a href="https://iopscience.iop.org/article/10.1088/2632-2153/ae5503/meta" target="_blank" rel="noopener">Published (Machine Learning: Science and Technology, 2026)</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <section id="committees">
+        <h2>Committees</h2>
+        <section>
+            <h3 style="margin-bottom: 1rem;">Organizing Committee</h3>
+            <div class="organizer-card">
+                <div class="organizer-photo">
+                    <img src="images/carlo.jpg" alt="Carlo Vittorio Cannistraci" style="width: 200px; height: 200px; background: #ddd; display: block;">
+                </div>
+                <div class="organizer-info">
+                    <h4><a href="https://brain.tsinghua.edu.cn/en/info/1010/1003.htm" target="_blank">Carlo Vittorio Cannistraci</a></h4>
+                    <p><strong>Satellite Chair</strong></p>
+                    <p> Zhou Yahui Chair Professor and Chief Scientist</p>
+                    <p> Director at the Center for Complex Network Intelligence (CCNI), Tsinghua Laboratory of Brain and Intelligence (THBI), Tsinghua University</p>
+                    <p> <a href="mailto:kalokagathos.agon@gmail.com">kalokagathos.agon@gmail.com</a></p>
+                </div>
+            </div>
+
+            <div class="organizer-card">
+                <div class="organizer-photo">
+                    <img src="images/thomas2.jpg" alt="Thomas Adler" style="width: 200px; height: 200px; background: #ddd; display: block;">
+                </div>
+                <div class="organizer-info">
+                    <h4><a href="https://brain.tsinghua.edu.cn/en/info/1048/1552.htm" target="_blank">Thomas Adler</a></h4>
+                    <p><strong>Vice Chair</strong></p>
+                    <p> PhD student</p>
+                    <p> Center for Complex Network Intelligence (CCNI), Tsinghua Laboratory of Brain and Intelligence (THBI), Tsinghua University</p>
+                    <p> <a href="mailto:thomas0299@gmail.com">thomas0299@gmail.com</a></p>
+                </div>
+            </div>
+
+            <div class="organizer-card">
+                <div class="organizer-photo">
+                    <img src="images/diego.jpg" alt="Diego Cerretti" style="width: 200px; height: 200px; background: #ddd; display: block;">
+                </div>
+                <div class="organizer-info">
+                    <h4><a href="https://brain.tsinghua.edu.cn/en/info/1048/1618.htm" target="_blank">Diego Cerretti</a></h4>
+                    <p><strong>Communications and Outreach Chair</strong></p>
+                    <p> Masters student</p>
+                    <p> Center for Complex Network Intelligence (CCNI), Tsinghua Laboratory of Brain and Intelligence (THBI), Tsinghua University</p>
+                </div>
+            </div>
+
+            <div class="organizer-card">
+                <div class="organizer-photo">
+                    <img src="images/ilyes.jpg" alt="Ilyes Abdelhamid" style="width: 200px; height: 200px; background: #ddd; display: block;">
+                </div>
+                <div class="organizer-info">
+                    <h4><a href="https://brain.tsinghua.edu.cn/en/info/1093/1548.htm" target="_blank">Ilyes Abdelhamid</a></h4>
+                    <p> Postdoc</p>
+                    <p> Center for Complex Network Intelligence (CCNI), Tsinghua Laboratory of Brain and Intelligence (THBI), Tsinghua University</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h3 style="margin-bottom: 1rem;">Special Issue Committee</h3>
+            <div class="organizer-card">
+                <div class="organizer-photo">
+                    <img src="images/lock.jpg" alt="Lock Yue Chew" style="width: 200px; height: 200px; background: #ddd; display: block;">
+                </div>
+                <div class="organizer-info">
+                    <h4><a href="https://sites.google.com/view/lockyuechew/home?authuser=0" target="_blank">Lock Yue Chew</a></h4>
+                    <p><strong>Guest Editor</strong></p>
+                    <p>Professor, Division of Physics & Applied Physics. Associate Dean (Students), College of Science</p>
+                    <p>School of Physical & Mathematical Sciences, Nanyang Technological University</p>
+                    <p> <a href="mailto:lockyue@ntu.edu.sg">lockyue@ntu.edu.sg</a></p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h3 style="margin-bottom: 1rem;">Technical Program Committee</h3>
+            <p style="margin-top: 1rem;"><strong>Program Chairs:</strong></p>
+            <ul style="margin-left: 40px;">
+                <li>Carlo Vittorio Cannistraci (NSIA)</li>
+                <li>Thomas Adler (NSIA)</li>
+                <li>Lock Yue Chew (Special Issue)</li>
+            </ul>
+
+            <p style="margin-top: 1rem;"><strong>Abstract Reviewers:</strong></p>
+            <ul style="margin-left: 40px;">
+                <li>Ruben Christon</li>
+                <li>Cormac O'Brien</li>
+                <li>Jiaqing Lyu</li>
+                <li>Diego Cerretti</li>
+                <li>Raghav Sharma</li>
+                <li>Boyu Su</li>
+                <li>Junda Chen</li>
+                <li>Kangyou Bao</li>
+                <li>Wenqi Gu</li>
+                <li>Worawate Ausawalaithong</li>
+                <li>Arsham Ghavasieh</li>
+                <li>Hanming Li</li>
+            </ul>
+        </section>
+    </section>
+
+    <section id="call-for-abstracts">
+        <h2>Call for Abstracts</h2>
+        <p>The call for abstracts is now closed. Thank you to everyone who submitted their work. The satellite was a great success.</p>
+        <p>Selected abstracts will be invited to contribute to a <a href="#special-issue">joint special issue</a> on <strong>"Complexity of AI"</strong> in the journals <em>Entropy</em> and <em>Complexities</em>.</p>
+        <br>
+        <section>
+            <h3>Topics of Interest</h3>
+            <p>The satellite welcomes submissions on the following topics (not limited to):</p>
+            <ul style="margin-left: 40px;">
+                <li>Dynamic sparsity and efficient learning in natural and artificial intelligence</li>
+                <li>Topological self-organization in adaptive complex systems</li>
+                <li>Complex network intelligence</li>
+                <li>Epitopological learning</li>
+                <li>Network automata learning rules and plasticity mechanisms</li>
+                <li>Brain-inspired sparse neural architectures</li>
+                <li>Emergent intelligence properties in network-based artificial complex systems</li>
+                <li>Higher-order interactions and learning in natural and artificial intelligent systems</li>
+                <li>Network geometry and representation learning</li>
+                <li>Non-Euclidean spaces for deep learning</li>
+                <li>Network Science for AI & AI for Network Science</li>
+            </ul>
+            <br>
+            <p><strong>We especially encourage submissions on novel and original topics</strong> that bridge network science and artificial intelligence.</p>
+        </section>
+
+        <section>
+            <h3>Important Dates</h3>
+            <p>To align with the NetSci early bird deadline, we will use two submission rounds: Round 1 confirms abstract acceptance (without talk/poster designation), and Round 2 assigns talks vs. posters; new submissions are still welcome after Round 1. (AoE - Anywhere on Earth):</p>
+            <ul style="margin-left: 40px;">
+                <li><s><strong>February 12 (AoE):</strong> Call for abstracts opens</s></li>
+                <li><s><strong>March 9 (AoE):</strong> DEADLINE: Round 1 submission</s></li>
+                <li><s><strong>March 17 (AoE):</strong> Notification of accepted abstracts - Round 1</s></li>
+                <li><s><strong>March 27:</strong> NetSci 2026 early bird registration deadline</s></li>
+                <li><s><strong>April 19 (AoE):</strong> DEADLINE: Round 2 submission</s></li>
+                <li><s><strong>May 10 (Previously April 28) (AoE):</strong> Notification of accepted talks and posters - Round 2</s></li>
+                <li><s><strong>May 20 (AoE):</strong> Final submission of poster/talk.</s></li>
+                <li><s><strong>June 1:</strong> NSIA Satellite 2026.</s></li>
+                <li><s><strong>June 1-5:</strong> NetSci 2026.</s></li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Submission Format</h3>
+            <p><strong>Abstract Format:</strong> One-page abstract (in PDF format) submitted anonymously. Your abstract may include one figure or table if needed. It MUST also include a small paragraph that directly argues why this paper is relevant to NSIA (doesn't count towards the one page limit).</p>
+            <p><strong>Review Process:</strong> Double-blind peer review through <a href="https://openreview.net/group?id=NSIA/2026/Conference#tab-your-consoles">OpenReview</a> platform. We aim to have a minimum of three reviewers per submission, giving a score of 3 for talk, 2 for poster, and 1 for rejection.</p>
+            <p><strong>Accepted Format:</strong> Accepted talks will be 15 minutes (10 minutes for the talk, and 5 minutes for questions).</p>
+            <p><strong>Poster Size:</strong> Poster boards are 48" wide x 36" tall (landscape orientation). Your poster should be smaller than these dimensions. Mounting material will be provided.</p>
+            <p><strong>Prizes:</strong> There will be a certificate for best poster and the best contributed talk.</p>
+        </section>
+
+        <section>
+            <h3>Submission Eligibility</h3>
+            <p>The satellite does not have archival proceedings. Therefore, we welcome submissions that are recently published, under peer review, or works in progress.</p>
+        </section>
+    </section>
+
+    <section id="special-issue">
+        <h2>Special Issue</h2>
+        <h3 style="margin-bottom: 1rem;">Complexity of AI - Joint Special Issue in Entropy and Complexities</h3>
+        <p>Selected abstracts accepted at the NSIA 2026 satellite will be invited to contribute to a joint special issue <strong>"Complexity of AI"</strong>, which is guest edited by Dr. Siew Ann Cheong (NTU), Dr. Ling Feng (A*STAR), and Dr. Lock Yue Chew (NTU) for the open access journals <em>Entropy</em> (ISSN 1099-4300, IF 2.0) and <em>Complexities</em>. This special issue will feature papers exploring the complexity of AI models from diverse perspectives, including methods, theories, applications, and empirical studies. You can find the full scope of the special issue for <a href="https://www.mdpi.com/journal/entropy/special_issues/AQO5Z1H353" target="_blank" rel="noopener">Entropy</a> and <a href="https://www.mdpi.com/journal/complexities/special_issues/477OQWUB64" target="_blank" rel="noopener">Complexities</a>.</p>
+        <br>
+        <p>Topics covered include:</p>
+        <ul style="margin-left: 60px;">
+            <li>Emergence and phase transitions in AI/ML models</li>
+            <li>Statistical mechanics of neural networks</li>
+            <li>Dynamics of neural networks training and inference</li>
+            <li>Power laws in AI/ML models</li>
+            <li>Self organization in neural networks</li>
+            <li>Energy based models and analysis</li>
+            <li>Reinforcement learning in multi-agent systems</li>
+            <li>Adaptive and causal ML and AI</li>
+        </ul>
+        <br>
+        <p>This Special Issue is organized in conjunction with the Focused Session entitled "Complexity of AI" at the <a href="https://apcncs2026.github.io/" target="_blank" rel="noopener">Asia-Pacific Summer School and Conference on Networks and Complex Systems (APCNCS) 2026</a>, held in Singapore.</p>
+        <div style="text-align: center; margin-top: 40px;">
+            <img src="images/entropy.png" alt="Entropy Journal Logo" style="height: 120px; width: auto; margin: 0 20px;">
+            <img src="images/complexities.png" alt="Complexities Journal Logo" style="height: 120px; width: auto; margin: 0 20px;">
+        </div>
+    </section>
+
+    <section id="media">
+        <h2>Media</h2>
+        <p>The flyer used to promote NSIA 2026, shared with the hashtag <strong>#NSIA2026</strong>.</p>
+        <div class="flyer-container">
+            <img src="images/new_flyer.png" alt="NSIA 2026 Satellite Flyer" class="flyer-image" loading="lazy">
+            <div class="flyer-actions">
+                <a href="images/new_flyer.png" download class="btn btn-primary">Download Flyer</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="photos">
+        <h2>Event Photos</h2>
         <div class="gallery">
-            <img src="images/event_pics/netsci_1.JPG" alt="Netsci Photo 1">
-            <img src="images/event_pics/netsci_2.JPG" alt="Netsci Photo 2">
-            <img src="images/event_pics/netsci_3.JPG" alt="Netsci Photo 3">
-            <img src="images/event_pics/netsci_4.JPG" alt="Netsci Photo 4">
-            <img src="images/event_pics/netsci_5.JPG" alt="Netsci Photo 5">
-            <img src="images/event_pics/netsci_6.JPG" alt="Netsci Photo 6">
-            <img src="images/event_pics/nsia1.jpeg" alt="Event Photo 1">
-            <img src="images/event_pics/nsia2.jpeg" alt="Event Photo 2">
-            <img src="images/event_pics/nsia3.jpeg" alt="Event Photo 3">
-            <img src="images/event_pics/nsia4.jpeg" alt="Event Photo 4">
-            <img src="images/event_pics/nsia5.jpeg" alt="Event Photo 5">
-            <img src="images/event_pics/nsia6.jpeg" alt="Event Photo 6">
-            <img src="images/event_pics/nsia7.jpeg" alt="Event Photo 7">
-            <img src="images/event_pics/nsiaa.jpg" alt="Event Photo 8">
-            <img src="images/event_pics/nsiab.jpg" alt="Event Photo 9">
-            <img src="images/event_pics/nsiac.jpg" alt="Event Photo 10">
+            <img src="images/event_pics/netsci_1.JPG" alt="Netsci Photo 1" loading="lazy">
+            <img src="images/event_pics/netsci_2.JPG" alt="Netsci Photo 2" loading="lazy">
+            <img src="images/event_pics/netsci_3.JPG" alt="Netsci Photo 3" loading="lazy">
+            <img src="images/event_pics/netsci_4.JPG" alt="Netsci Photo 4" loading="lazy">
+            <img src="images/event_pics/netsci_5.JPG" alt="Netsci Photo 5" loading="lazy">
+            <img src="images/event_pics/netsci_6.JPG" alt="Netsci Photo 6" loading="lazy">
+            <img src="images/event_pics/nsia1.jpeg" alt="Event Photo 1" loading="lazy">
+            <img src="images/event_pics/nsia2.jpeg" alt="Event Photo 2" loading="lazy">
+            <img src="images/event_pics/nsia3.jpeg" alt="Event Photo 3" loading="lazy">
+            <img src="images/event_pics/nsia4.jpeg" alt="Event Photo 4" loading="lazy">
+            <img src="images/event_pics/nsia5.jpeg" alt="Event Photo 5" loading="lazy">
+            <img src="images/event_pics/nsia6.jpeg" alt="Event Photo 6" loading="lazy">
+            <img src="images/event_pics/nsia7.jpeg" alt="Event Photo 7" loading="lazy">
+            <img src="images/event_pics/nsiaa.jpg" alt="Event Photo 8" loading="lazy">
+            <img src="images/event_pics/nsiab.jpg" alt="Event Photo 9" loading="lazy">
+            <img src="images/event_pics/nsiac.jpg" alt="Event Photo 10" loading="lazy">
+        </div>
+    </section>
+
+    <section id="sponsors" class="sponsors-section">
+        <h2>Gold Sponsor</h2>
+        <div class="logo-rows">
+            <div class="logos centered gold-sponsor">
+                <div class="logo-placeholder">
+                    <a href="https://www.sparsemindai.com/?lang=en" target="_blank" rel="noopener noreferrer">
+                        <img src="images/sparsemind.png" alt="Sparsemind AI" style="max-width: 360px; width: 100%; height: auto; background: #eee; display: block;">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <h2>Sponsors</h2>
+        <div class="logo-rows">
+            <div class="logos centered">
+                <div class="logo-placeholder">
+                    <a href="https://brain.tsinghua.edu.cn/en/Research1/Research_Centers/Complex_Network_Intelligence_Center.htm" target="_blank" rel="noopener noreferrer">
+                        <img src="images/output_CCNI_transparent.png" alt="Center for Complex Network Intelligence" style="height: 150px; width: auto; background: #eee; display: block;">
+                    </a>
+                </div>
+                <div class="logo-placeholder">
+                    <a href="https://brain.tsinghua.edu.cn/en/index.htm" target="_blank" rel="noopener noreferrer">
+                        <img src="images/thbi3.png" alt="Tsinghua Laboratory of Brain and Intelligence" style="width: 250px; height: 150px; background: #eee; display: block;">
+                    </a>
+                </div>
+            </div>
+            <div class="logos centered">
+                <div class="logo-placeholder">
+                    <img src="images/thups2.png" alt="Department of Psychological and Cognitive Sciences, Tsinghua University" style="width: 400px; height: 80px; background: #eee; display: block;">
+                </div>
+                <div class="logo-placeholder">
+                    <img src="images/thucs.png" alt="Department of Computer Science and Technology, Tsinghua University" style="width: 350px; height: 120px; background: #eee; display: block;">
+                </div>
+            </div>
         </div>
     </section>
 </main>
+
 <footer>
     <div class="container">
-        <p>&copy; 2026 NetSci Satellite. All rights reserved.</p>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/company/network-science-informs-ai/" target="_blank" aria-label="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="white">
+                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
+            </a>
+
+            <a href="https://x.com/NSIAsatellite" target="_blank" aria-label="X (Twitter)">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="white">
+                    <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/>
+                </svg>
+            </a>
+        </div>
+        <p>&copy; 2026 Network Science Informs AI (NSIA). All rights reserved.</p>
     </div>
 </footer>
+<script src="js/speakers-data-2026.js"></script>
+<script src="js/speakers.js"></script>
 </body>
 </html>
