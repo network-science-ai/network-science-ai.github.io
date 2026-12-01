@@ -77,8 +77,8 @@ html {
     scroll-padding-top: 100px;
 }
 
-/* Space above the page content, the same on every page. The NetSci logo
-   (js/logo-injector.js, static on 2026.html) sits in it at the right edge
+/* Space above the page content, the same on every page. The conference logo
+   (NetSciX 2027 from js/logo-injector.js, NetSci 2026 on 2026.html) sits in it at the right edge
    of the content column. The logo is out of the flow and sized to fit the
    band, so it never changes where the content starts. */
 main.container {
@@ -94,7 +94,6 @@ main.container {
     height: var(--logo-band);
     display: flex;
     align-items: center;
-    gap: 2rem;
 }
 
 /* Sized by height so it always fits the band */
@@ -115,37 +114,12 @@ main.container {
     height: 4rem;
 }
 
-/* Small phones: shrink both logos so the pair fits the content width */
-@media (max-width: 400px) {
-    .logo-row {
-        gap: 1rem;
-    }
-
-    .logo-row-image {
-        height: 2.5rem;
-    }
-
-    .logo-row-image.netscix {
-        height: 3.25rem;
-    }
-
-    .logo-row-caption {
-        font-size: 0.9rem;
-    }
-}
-
-/* NetSci 2027 logo (plain SVG mark) with the edition written underneath */
+/* Link around the NetSciX 2027 logo */
 .logo-row-link {
     display: flex;
     flex-direction: column;
     align-items: center;
     text-decoration: none;
-}
-
-.logo-row-caption {
-    color: #d1232a;
-    font-size: 1.05rem;
-    line-height: 1.2;
 }
 
 .main-logo-right {
