@@ -711,6 +711,37 @@ footer {
     text-decoration: underline;
 }
 
+.speaker-list-featured {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: left;
+    gap: 1.25rem;
+    max-width: 900px;
+}
+
+.speaker-list-featured .speaker-list-avatar {
+    width: 120px;
+    height: 120px;
+}
+
+.speaker-list-featured .speaker-list-name a,
+.speaker-list-bio a {
+    color: #2c3e50;
+    text-decoration: none;
+}
+
+.speaker-list-featured .speaker-list-name a:hover,
+.speaker-list-bio a:hover {
+    text-decoration: underline;
+}
+
+.speaker-list-bio {
+    font-size: 0.95rem;
+    color: #555;
+    margin-top: 0.5rem;
+}
+
 .schedule-table .affiliation {
     font-size: 0.9rem;
     color: #777;
@@ -830,6 +861,12 @@ footer {
 
 /* Responsive Design */
 @media (max-width: 768px) {
+    .speaker-list-featured {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
     .organizer-card {
         flex-direction: column;
         align-items: center;
